@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head><title>Registration Form</title></head>
+    <body>
+        <form id="registration form" on submit="returnvalidateform()">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="EMAIL" required>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" required pattern="[0-9]{10}">
+            <button type="submit">Register</button>
+
+        </form>
+        <script>
+            functionvalidateform(){
+                const phone=document.getElementById('phone').value;
+                if(!/^\d{10}$/.test(phone)){
+                    alert('Invalid');
+                    return false;
+                }
+                alert('Registration Successful!');
+                return true;
+            }
+        </script>
+    </body>
+</html>
